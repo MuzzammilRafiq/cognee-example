@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local configuration and credentials
+.env
+
+# Cognee embedded databases, ingested data, caches, and logs
+.data/
+.cognee_data/
+.cognee_system/
+.cognee_cache/
+.cognee_logs/

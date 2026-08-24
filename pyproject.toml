@@ -1,0 +1,13 @@
+[project]
+name = "cognee-example"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cognee[fastembed]",
+    "transformers>=4.46.3,<5",
+]
+
+[tool.uv.sources]
+cognee = { path = "../cognee", editable = true }
